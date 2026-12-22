@@ -1,0 +1,9 @@
+{
+  "name": "Supplier Stock Sync",
+  "brief": "Supplier Stock Sync takes a supplier's stock and price file each morning and checks every row before anything changes. It is used by the stock manager of a small kitchenware shop. Its main screens are Upload (the file, a staging list with green and red marks, and a Commit button) and Catalogue (the shop's products).",
+  "pages": [
+    {"name": "Home", "path": "/"},
+    {"name": "Upload", "path": "/#/upload"},
+    {"name": "Catalogue", "path": "/#/catalogue"}
+  ]
+}
